@@ -4,7 +4,8 @@ import React, { useEffect, useState } from "react";
 // A relative path keeps the request on the same origin as the page, so the browser
 // asks for no CORS permission. Replacing this with a full URL on another host is
 // what turns the same fetch into a cross-origin request.
-const FEED_URL = "/posts.json";
+// 13.63.4.219 : l'Elastic IP de l'instance (section 7.1). À remplacer par la tienne si tu refais le lab.
+const FEED_URL = "http://13.63.4.219/posts";
 
 function PostCard({ post }) {
   return (
